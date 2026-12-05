@@ -1,0 +1,239 @@
+{
+  "study": "OpenNeuro ds008579 (GRMPY)",
+  "release": "1.0.0",
+  "git_tree": "d8772055fef401cdf951cc8959f4e38e0a0ba8de",
+  "source": "https://openneuro.org/datasets/ds008579/versions/1.0.0",
+  "selection": "All adults with dx_bp=1 (any bipolar spectrum). Controls require dx_none=1, dx_pscat=noDSMdx and all other binary diagnosis flags absent. Equal numbers per T1 site and acquisition stratum, controls ordered by SHA256 of public ID. Session 1 refaced T1; missing scans and API rejections count as unsuccessful.",
+  "unique_participants": 231,
+  "excluded": {
+    "missing_age": 0,
+    "under_18": 24,
+    "adult_other_or_unclear_diagnosis": 146,
+    "eligible_controls_not_sampled": 43
+  },
+  "age_among_bipolar_cases": {
+    "missing_age": 0,
+    "under_18": 1,
+    "adult": 9
+  },
+  "cohort": {
+    "bipolar": 9,
+    "control": 9
+  },
+  "acquisition_strata": [
+    {
+      "InstitutionName": "Hospital Univ. of Pennsylvania",
+      "Manufacturer": "Siemens",
+      "ManufacturersModelName": "Prisma",
+      "MagneticFieldStrength": "3",
+      "MRAcquisitionType": "3D",
+      "ProtocolName": "MPRAGE_TI1100_ipat2",
+      "bipolar": 0,
+      "control": 0,
+      "eligible_controls": 3
+    },
+    {
+      "InstitutionName": "SC3T",
+      "Manufacturer": "Siemens",
+      "ManufacturersModelName": "Prisma",
+      "MagneticFieldStrength": "3",
+      "MRAcquisitionType": "3D",
+      "ProtocolName": "MPRAGE_TI1100_ipat2",
+      "bipolar": 8,
+      "control": 8,
+      "eligible_controls": 32
+    },
+    {
+      "InstitutionName": "University of Pennsylvania",
+      "Manufacturer": "Siemens",
+      "ManufacturersModelName": "Prisma",
+      "MagneticFieldStrength": "3",
+      "MRAcquisitionType": "3D",
+      "ProtocolName": "MPRAGE_TI1100_ipat2",
+      "bipolar": 1,
+      "control": 1,
+      "eligible_controls": 17
+    }
+  ],
+  "selection_sha256": "6102886e413c18e2f31c53d3576974cf6ea652f2e4752607f9a5a71081bd950d",
+  "missing_volume": 0,
+  "missing_by_group": {
+    "bipolar": 0,
+    "control": 0
+  },
+  "model_sha256": "9eeb47996c5546a9cb6f8debf26beac0a7d183261bde9999767f00c0d70b5043",
+  "high_sensitivity": {
+    "png": {
+      "confusion": {
+        "tp": 2,
+        "tn": 7,
+        "fp": 2,
+        "fn": 7
+      },
+      "accepted": 18,
+      "rejected": 0,
+      "rejected_bipolar": 0,
+      "rejected_control": 0,
+      "correct": 9,
+      "total": 18,
+      "accuracy": 0.5,
+      "accuracy_ci_95": [
+        0.2903,
+        0.7097
+      ],
+      "sensitivity_ci_95": [
+        0.0632,
+        0.5474
+      ],
+      "sensitivity": 0.2222,
+      "specificity": 0.7778,
+      "balanced_accuracy": 0.5,
+      "accepted_roc_auc": 0.5926,
+      "api_rejected": 0
+    },
+    "jpeg85": {
+      "confusion": {
+        "tp": 2,
+        "tn": 7,
+        "fp": 2,
+        "fn": 7
+      },
+      "accepted": 18,
+      "rejected": 0,
+      "rejected_bipolar": 0,
+      "rejected_control": 0,
+      "correct": 9,
+      "total": 18,
+      "accuracy": 0.5,
+      "accuracy_ci_95": [
+        0.2903,
+        0.7097
+      ],
+      "sensitivity_ci_95": [
+        0.0632,
+        0.5474
+      ],
+      "sensitivity": 0.2222,
+      "specificity": 0.7778,
+      "balanced_accuracy": 0.5,
+      "accepted_roc_auc": 0.5556,
+      "api_rejected": 0
+    },
+    "volume": {
+      "confusion": {
+        "tp": 7,
+        "tn": 1,
+        "fp": 8,
+        "fn": 2
+      },
+      "accepted": 18,
+      "rejected": 0,
+      "rejected_bipolar": 0,
+      "rejected_control": 0,
+      "correct": 8,
+      "total": 18,
+      "accuracy": 0.4444,
+      "accuracy_ci_95": [
+        0.2456,
+        0.6628
+      ],
+      "sensitivity_ci_95": [
+        0.4526,
+        0.9368
+      ],
+      "sensitivity": 0.7778,
+      "specificity": 0.1111,
+      "balanced_accuracy": 0.4444,
+      "accepted_roc_auc": 0.3333,
+      "api_rejected": 0
+    },
+    "jpeg85_changes_from_png": 0
+  },
+  "standard": {
+    "png": {
+      "confusion": {
+        "tp": 2,
+        "tn": 9,
+        "fp": 0,
+        "fn": 7
+      },
+      "accepted": 18,
+      "rejected": 0,
+      "rejected_bipolar": 0,
+      "rejected_control": 0,
+      "correct": 11,
+      "total": 18,
+      "accuracy": 0.6111,
+      "accuracy_ci_95": [
+        0.3862,
+        0.7969
+      ],
+      "sensitivity_ci_95": [
+        0.0632,
+        0.5474
+      ],
+      "sensitivity": 0.2222,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.6111,
+      "accepted_roc_auc": 0.6543,
+      "api_rejected": 0
+    },
+    "jpeg85": {
+      "confusion": {
+        "tp": 2,
+        "tn": 9,
+        "fp": 0,
+        "fn": 7
+      },
+      "accepted": 18,
+      "rejected": 0,
+      "rejected_bipolar": 0,
+      "rejected_control": 0,
+      "correct": 11,
+      "total": 18,
+      "accuracy": 0.6111,
+      "accuracy_ci_95": [
+        0.3862,
+        0.7969
+      ],
+      "sensitivity_ci_95": [
+        0.0632,
+        0.5474
+      ],
+      "sensitivity": 0.2222,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.6111,
+      "accepted_roc_auc": 0.642,
+      "api_rejected": 0
+    },
+    "volume": {
+      "confusion": {
+        "tp": 0,
+        "tn": 9,
+        "fp": 0,
+        "fn": 9
+      },
+      "accepted": 18,
+      "rejected": 0,
+      "rejected_bipolar": 0,
+      "rejected_control": 0,
+      "correct": 9,
+      "total": 18,
+      "accuracy": 0.5,
+      "accuracy_ci_95": [
+        0.2903,
+        0.7097
+      ],
+      "sensitivity_ci_95": [
+        0.0,
+        0.2991
+      ],
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.5,
+      "accepted_roc_auc": 0.3333,
+      "api_rejected": 0
+    },
+    "jpeg85_changes_from_png": 0
+  }
+}

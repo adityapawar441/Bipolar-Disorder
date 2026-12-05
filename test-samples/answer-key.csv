@@ -1,0 +1,5 @@
+alias,png,jpg,reference_study_group
+scan-01,scan-01.png,scan-01.jpg,control
+scan-02,scan-02.png,scan-02.jpg,control
+scan-03,scan-03.png,scan-03.jpg,bipolar
+scan-04,scan-04.png,scan-04.jpg,bipolar

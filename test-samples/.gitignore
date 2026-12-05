@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README.txt
+!answer-key.csv
+!mindscreen-mri-samples.zip
+!scan-0[1-4].png
+!scan-0[1-4].jpg

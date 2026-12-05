@@ -1,0 +1,192 @@
+{
+  "study": "OpenNeuro ds005237",
+  "release": "1.1.3",
+  "model_sha256": "9eeb47996c5546a9cb6f8debf26beac0a7d183261bde9999767f00c0d70b5043",
+  "cohort": {
+    "bipolar": 18,
+    "control": 18
+  },
+  "site_counts": {
+    "2": 36
+  },
+  "missing_volume": 2,
+  "missing_by_group": {
+    "control": 2
+  },
+  "source": "https://openneuro.org/datasets/ds005237/versions/1.1.3",
+  "selection": "All primary bipolar I cases and an equal number of controls per site. Controls had no primary or secondary diagnosis and were ordered by hash of public study ID. First available anatomical T1 per person. No replacement for missing scans.",
+  "high_sensitivity": {
+    "png": {
+      "confusion": {
+        "tp": 17,
+        "tn": 0,
+        "fp": 15,
+        "fn": 1
+      },
+      "accepted": 33,
+      "rejected": 3,
+      "rejected_bipolar": 0,
+      "rejected_control": 3,
+      "correct": 17,
+      "total": 36,
+      "accuracy": 0.4722,
+      "accuracy_ci_95": [
+        0.3199,
+        0.6299
+      ],
+      "sensitivity_ci_95": [
+        0.7424,
+        0.9901
+      ],
+      "sensitivity": 0.9444,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.4722,
+      "accepted_roc_auc": 0.5593,
+      "api_rejected": 1
+    },
+    "jpeg85": {
+      "confusion": {
+        "tp": 17,
+        "tn": 0,
+        "fp": 15,
+        "fn": 1
+      },
+      "accepted": 33,
+      "rejected": 3,
+      "rejected_bipolar": 0,
+      "rejected_control": 3,
+      "correct": 17,
+      "total": 36,
+      "accuracy": 0.4722,
+      "accuracy_ci_95": [
+        0.3199,
+        0.6299
+      ],
+      "sensitivity_ci_95": [
+        0.7424,
+        0.9901
+      ],
+      "sensitivity": 0.9444,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.4722,
+      "accepted_roc_auc": 0.5852,
+      "api_rejected": 1
+    },
+    "volume": {
+      "confusion": {
+        "tp": 18,
+        "tn": 0,
+        "fp": 15,
+        "fn": 0
+      },
+      "accepted": 33,
+      "rejected": 3,
+      "rejected_bipolar": 0,
+      "rejected_control": 3,
+      "correct": 18,
+      "total": 36,
+      "accuracy": 0.5,
+      "accuracy_ci_95": [
+        0.3447,
+        0.6553
+      ],
+      "sensitivity_ci_95": [
+        0.8241,
+        1.0
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.5,
+      "accepted_roc_auc": 0.5222,
+      "api_rejected": 1
+    },
+    "jpeg85_changes_from_png": 0
+  },
+  "standard": {
+    "png": {
+      "confusion": {
+        "tp": 13,
+        "tn": 4,
+        "fp": 11,
+        "fn": 5
+      },
+      "accepted": 33,
+      "rejected": 3,
+      "rejected_bipolar": 0,
+      "rejected_control": 3,
+      "correct": 17,
+      "total": 36,
+      "accuracy": 0.4722,
+      "accuracy_ci_95": [
+        0.3199,
+        0.6299
+      ],
+      "sensitivity_ci_95": [
+        0.4913,
+        0.875
+      ],
+      "sensitivity": 0.7222,
+      "specificity": 0.2222,
+      "balanced_accuracy": 0.4722,
+      "accepted_roc_auc": 0.537,
+      "api_rejected": 1
+    },
+    "jpeg85": {
+      "confusion": {
+        "tp": 13,
+        "tn": 4,
+        "fp": 11,
+        "fn": 5
+      },
+      "accepted": 33,
+      "rejected": 3,
+      "rejected_bipolar": 0,
+      "rejected_control": 3,
+      "correct": 17,
+      "total": 36,
+      "accuracy": 0.4722,
+      "accuracy_ci_95": [
+        0.3199,
+        0.6299
+      ],
+      "sensitivity_ci_95": [
+        0.4913,
+        0.875
+      ],
+      "sensitivity": 0.7222,
+      "specificity": 0.2222,
+      "balanced_accuracy": 0.4722,
+      "accepted_roc_auc": 0.5481,
+      "api_rejected": 1
+    },
+    "volume": {
+      "confusion": {
+        "tp": 8,
+        "tn": 10,
+        "fp": 5,
+        "fn": 10
+      },
+      "accepted": 33,
+      "rejected": 3,
+      "rejected_bipolar": 0,
+      "rejected_control": 3,
+      "correct": 18,
+      "total": 36,
+      "accuracy": 0.5,
+      "accuracy_ci_95": [
+        0.3447,
+        0.6553
+      ],
+      "sensitivity_ci_95": [
+        0.2456,
+        0.6628
+      ],
+      "sensitivity": 0.4444,
+      "specificity": 0.5556,
+      "balanced_accuracy": 0.5,
+      "accepted_roc_auc": 0.5222,
+      "api_rejected": 1
+    },
+    "jpeg85_changes_from_png": 0
+  }
+}

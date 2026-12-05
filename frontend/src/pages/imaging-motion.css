@@ -1,0 +1,32 @@
+.analysis-transfer { color: #c3d8cd; font-size: .84rem; }
+.analysis-readout h3 { margin-block: .25rem .5rem; color: inherit; font-size: clamp(1.8rem, 3.5vw, 2.7rem); }
+.analysis-readout > p { font-size: .96rem; }
+.analysis-stages { display: flex; flex-wrap: wrap; gap: .3rem .9rem; padding: 0; margin: .9rem 0 .5rem; list-style: none; }
+.analysis-stages li { display: flex; align-items: center; gap: .35rem; font-size: .88rem; color: #c3d8cd; }
+.analysis-stages li[aria-current] { color: var(--on-accent); font-weight: 700; }
+.analysis-node { width: 1.25rem; height: 1.25rem; display: grid; place-items: center; border: 1px solid currentColor; border-radius: 50%; font-size: .7rem; line-height: 1; }
+.analysis-stages [data-state="active"] .analysis-node { color: var(--frame); background: #c8f3d8; border-color: #c8f3d8; }
+.analysis-tools { display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; border-top: 1px solid #628073; }
+.analysis-tools button { min-height: 44px; padding: .3rem 0; background: transparent; color: var(--on-accent); border: 0; text-decoration: underline; text-underline-offset: .2em; }
+.analysis-tools button:focus-visible { outline-color: var(--on-accent); }
+.analysis-transfer { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) {
+  .imaging-heading h1, .imaging-page .file-choice, .imaging-aside details[open] > :not(summary) {
+    animation: scan-arrive 320ms cubic-bezier(.2,.75,.25,1) both;
+  }
+  .imaging-actions .screen-choice { position: relative; transition: border-color var(--motion), background-color var(--motion); }
+  .imaging-actions .screen-choice.chosen::after {
+    content: ''; position: absolute; inset: -1px; border: 1px solid var(--teal); border-radius: inherit;
+    pointer-events: none; animation: choice-confirm 320ms ease-out both;
+  }
+  .analysis-stages [data-state="active"] .analysis-node { animation: node-activate 320ms ease-out; }
+  .imaging-drop { transition: border-color var(--motion), background-color var(--motion); }
+  .imaging-drop > svg, .analyze-trigger svg { transition: transform 220ms cubic-bezier(.2,.75,.25,1); }
+  .imaging-drop:is(.dragging, :focus-within) > svg { transform: translateY(-3px); }
+  .imaging-page .imaging-error { animation: scan-arrive 180ms ease-out; }
+  @media (hover: hover) {
+    .analyze-trigger:enabled:hover svg { transform: scale(1.15) rotate(-6deg); }
+  }
+}
+@keyframes scan-arrive { from { opacity: .35; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes node-activate { from { transform: scale(.82); } to { transform: scale(1); } }

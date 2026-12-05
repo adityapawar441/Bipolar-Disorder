@@ -1,0 +1,605 @@
+{
+  "active_model_sha256": "9eeb47996c5546a9cb6f8debf26beac0a7d183261bde9999767f00c0d70b5043",
+  "decision": "Retain both standard models. Neither trial qualified for release.",
+  "primary_slice_format": "PNG. JPEGs are repeat encodings of the same patients.",
+  "studies": {
+    "development": "UCLA: 130 development participants evaluated out of fold",
+    "ucla": "Original UCLA holdout: 12 bipolar, 32 controls",
+    "tcp": "OpenNeuro ds005237 version 1.1.3: 18 bipolar I, 18 controls, including two missing scans",
+    "grmpy": "OpenNeuro ds008579 version 1.0.0: 9 adult bipolar-spectrum cases, 9 controls, reserved before either expanded model was scored",
+    "araba": "Zenodo 3935636 T1_original: 24 bipolar, 19 controls, used only in expanded training"
+  },
+  "trials": {
+    "features_and_cutoffs": {
+      "operating_point": "standard",
+      "artifact_sha256": {
+        "incumbent": "9eeb47996c5546a9cb6f8debf26beac0a7d183261bde9999767f00c0d70b5043",
+        "candidate": "92ca6aa7b6569680b3fe9fc0ae329de504aec2479290188e8f2dac71d9714a46"
+      },
+      "release_rule": "Increase nested development correct count and preserve balanced accuracy. On the original and external cohorts separately, preserve correct count and improve at least one. Preserve total bipolar true positives across those two cohorts. Use PNG as the primary slice encoding and replay JPEG separately.",
+      "modalities": {
+        "image": {
+          "primary_format": "png",
+          "candidate": {
+            "representation": "pixels8",
+            "regularization_C": 10.0,
+            "decision_threshold": 0.5131180286407471
+          },
+          "counts": {
+            "development": {
+              "incumbent": {
+                "total": 130,
+                "correct": 82,
+                "tp": 18,
+                "tn": 64,
+                "fp": 29,
+                "fn": 19,
+                "rejected": 0,
+                "balanced_accuracy": 0.5873
+              },
+              "candidate": {
+                "total": 130,
+                "correct": 86,
+                "tp": 15,
+                "tn": 71,
+                "fp": 22,
+                "fn": 22,
+                "rejected": 0,
+                "balanced_accuracy": 0.5844
+              }
+            },
+            "ucla": {
+              "png": {
+                "incumbent": {
+                  "total": 44,
+                  "correct": 30,
+                  "tp": 6,
+                  "tn": 24,
+                  "fp": 8,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.625
+                },
+                "candidate": {
+                  "total": 44,
+                  "correct": 31,
+                  "tp": 6,
+                  "tn": 25,
+                  "fp": 7,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6406
+                }
+              },
+              "jpeg85": {
+                "incumbent": {
+                  "total": 44,
+                  "correct": 30,
+                  "tp": 6,
+                  "tn": 24,
+                  "fp": 8,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.625
+                },
+                "candidate": {
+                  "total": 44,
+                  "correct": 30,
+                  "tp": 6,
+                  "tn": 24,
+                  "fp": 8,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.625
+                }
+              },
+              "jpeg60": {
+                "incumbent": {
+                  "total": 44,
+                  "correct": 30,
+                  "tp": 6,
+                  "tn": 24,
+                  "fp": 8,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.625
+                },
+                "candidate": {
+                  "total": 44,
+                  "correct": 30,
+                  "tp": 6,
+                  "tn": 24,
+                  "fp": 8,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.625
+                }
+              }
+            },
+            "tcp": {
+              "png": {
+                "incumbent": {
+                  "total": 36,
+                  "correct": 17,
+                  "tp": 13,
+                  "tn": 4,
+                  "fp": 11,
+                  "fn": 5,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.4722
+                },
+                "candidate": {
+                  "total": 36,
+                  "correct": 17,
+                  "tp": 12,
+                  "tn": 5,
+                  "fp": 10,
+                  "fn": 6,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.4722
+                }
+              },
+              "jpeg85": {
+                "incumbent": {
+                  "total": 36,
+                  "correct": 17,
+                  "tp": 13,
+                  "tn": 4,
+                  "fp": 11,
+                  "fn": 5,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.4722
+                },
+                "candidate": {
+                  "total": 36,
+                  "correct": 17,
+                  "tp": 12,
+                  "tn": 5,
+                  "fp": 10,
+                  "fn": 6,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.4722
+                }
+              }
+            }
+          },
+          "gates": {
+            "development_correct_increased": true,
+            "development_balanced_accuracy_preserved": false,
+            "ucla_correct_preserved": true,
+            "tcp_correct_preserved": true,
+            "ucla_or_tcp_correct_increased": true,
+            "ucla_plus_tcp_bipolar_detected_preserved": false
+          },
+          "eligible_for_release": false
+        },
+        "volume": {
+          "primary_format": "volume",
+          "candidate": {
+            "representation": "cube32",
+            "regularization_C": 1.0,
+            "decision_threshold": 0.5521864593029022
+          },
+          "counts": {
+            "development": {
+              "incumbent": {
+                "total": 130,
+                "correct": 94,
+                "tp": 12,
+                "tn": 82,
+                "fp": 11,
+                "fn": 25,
+                "rejected": 0,
+                "balanced_accuracy": 0.603
+              },
+              "candidate": {
+                "total": 130,
+                "correct": 98,
+                "tp": 14,
+                "tn": 84,
+                "fp": 9,
+                "fn": 23,
+                "rejected": 0,
+                "balanced_accuracy": 0.6408
+              }
+            },
+            "ucla": {
+              "volume": {
+                "incumbent": {
+                  "total": 44,
+                  "correct": 37,
+                  "tp": 7,
+                  "tn": 30,
+                  "fp": 2,
+                  "fn": 5,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.7604
+                },
+                "candidate": {
+                  "total": 44,
+                  "correct": 35,
+                  "tp": 5,
+                  "tn": 30,
+                  "fp": 2,
+                  "fn": 7,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6771
+                }
+              }
+            },
+            "tcp": {
+              "volume": {
+                "incumbent": {
+                  "total": 36,
+                  "correct": 18,
+                  "tp": 8,
+                  "tn": 10,
+                  "fp": 5,
+                  "fn": 10,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.5
+                },
+                "candidate": {
+                  "total": 36,
+                  "correct": 19,
+                  "tp": 6,
+                  "tn": 13,
+                  "fp": 2,
+                  "fn": 12,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.5278
+                }
+              }
+            }
+          },
+          "gates": {
+            "development_correct_increased": true,
+            "development_balanced_accuracy_preserved": true,
+            "ucla_correct_preserved": false,
+            "tcp_correct_preserved": true,
+            "ucla_or_tcp_correct_increased": true,
+            "ucla_plus_tcp_bipolar_detected_preserved": false
+          },
+          "eligible_for_release": false
+        }
+      }
+    },
+    "expanded_training": {
+      "operating_point": "standard",
+      "artifact_sha256": {
+        "incumbent": "9eeb47996c5546a9cb6f8debf26beac0a7d183261bde9999767f00c0d70b5043",
+        "candidate": "f60de44b86ef71fee7374b524adc913de7eb36a0e82b1b6778d1897b866cf3bc"
+      },
+      "release_rule": "Increase nested development correct count and preserve balanced accuracy. On the original and external cohorts separately, preserve correct count and improve at least one. Preserve total bipolar true positives across those two cohorts. Use PNG as the primary slice encoding and replay JPEG separately.",
+      "modalities": {
+        "image": {
+          "primary_format": "png",
+          "candidate": {
+            "representation": "pixels8",
+            "regularization_C": 10.0,
+            "decision_threshold": 0.5,
+            "additional_training_accepted": {
+              "bipolar": 24,
+              "control": 19
+            }
+          },
+          "counts": {
+            "development": {
+              "incumbent": {
+                "total": 130,
+                "correct": 82,
+                "tp": 18,
+                "tn": 64,
+                "fp": 29,
+                "fn": 19,
+                "rejected": 0,
+                "balanced_accuracy": 0.5873
+              },
+              "candidate": {
+                "total": 130,
+                "correct": 84,
+                "tp": 19,
+                "tn": 65,
+                "fp": 28,
+                "fn": 18,
+                "rejected": 0,
+                "balanced_accuracy": 0.6062
+              }
+            },
+            "ucla": {
+              "png": {
+                "incumbent": {
+                  "total": 44,
+                  "correct": 30,
+                  "tp": 6,
+                  "tn": 24,
+                  "fp": 8,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.625
+                },
+                "candidate": {
+                  "total": 44,
+                  "correct": 29,
+                  "tp": 6,
+                  "tn": 23,
+                  "fp": 9,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6094
+                }
+              },
+              "jpeg85": {
+                "incumbent": {
+                  "total": 44,
+                  "correct": 30,
+                  "tp": 6,
+                  "tn": 24,
+                  "fp": 8,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.625
+                },
+                "candidate": {
+                  "total": 44,
+                  "correct": 29,
+                  "tp": 6,
+                  "tn": 23,
+                  "fp": 9,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6094
+                }
+              },
+              "jpeg60": {
+                "incumbent": {
+                  "total": 44,
+                  "correct": 30,
+                  "tp": 6,
+                  "tn": 24,
+                  "fp": 8,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.625
+                },
+                "candidate": {
+                  "total": 44,
+                  "correct": 29,
+                  "tp": 6,
+                  "tn": 23,
+                  "fp": 9,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6094
+                }
+              }
+            },
+            "tcp": {
+              "png": {
+                "incumbent": {
+                  "total": 36,
+                  "correct": 17,
+                  "tp": 13,
+                  "tn": 4,
+                  "fp": 11,
+                  "fn": 5,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.4722
+                },
+                "candidate": {
+                  "total": 36,
+                  "correct": 18,
+                  "tp": 15,
+                  "tn": 3,
+                  "fp": 12,
+                  "fn": 3,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.5
+                }
+              },
+              "jpeg85": {
+                "incumbent": {
+                  "total": 36,
+                  "correct": 17,
+                  "tp": 13,
+                  "tn": 4,
+                  "fp": 11,
+                  "fn": 5,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.4722
+                },
+                "candidate": {
+                  "total": 36,
+                  "correct": 18,
+                  "tp": 15,
+                  "tn": 3,
+                  "fp": 12,
+                  "fn": 3,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.5
+                }
+              }
+            },
+            "grmpy": {
+              "png": {
+                "incumbent": {
+                  "total": 18,
+                  "correct": 11,
+                  "tp": 2,
+                  "tn": 9,
+                  "fp": 0,
+                  "fn": 7,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6111
+                },
+                "candidate": {
+                  "total": 18,
+                  "correct": 11,
+                  "tp": 3,
+                  "tn": 8,
+                  "fp": 1,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6111
+                }
+              },
+              "jpeg85": {
+                "incumbent": {
+                  "total": 18,
+                  "correct": 11,
+                  "tp": 2,
+                  "tn": 9,
+                  "fp": 0,
+                  "fn": 7,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6111
+                },
+                "candidate": {
+                  "total": 18,
+                  "correct": 11,
+                  "tp": 3,
+                  "tn": 8,
+                  "fp": 1,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.6111
+                }
+              }
+            }
+          },
+          "gates": {
+            "development_correct_increased": true,
+            "development_balanced_accuracy_preserved": true,
+            "ucla_correct_preserved": false,
+            "tcp_correct_preserved": true,
+            "ucla_or_tcp_correct_increased": true,
+            "ucla_plus_tcp_bipolar_detected_preserved": true,
+            "grmpy_correct_preserved": true,
+            "grmpy_bipolar_detected_preserved": true
+          },
+          "eligible_for_release": false
+        },
+        "volume": {
+          "primary_format": "volume",
+          "candidate": {
+            "representation": "cube32",
+            "regularization_C": 1.0,
+            "decision_threshold": 0.5,
+            "additional_training_accepted": {
+              "bipolar": 24,
+              "control": 19
+            }
+          },
+          "counts": {
+            "development": {
+              "incumbent": {
+                "total": 130,
+                "correct": 94,
+                "tp": 12,
+                "tn": 82,
+                "fp": 11,
+                "fn": 25,
+                "rejected": 0,
+                "balanced_accuracy": 0.603
+              },
+              "candidate": {
+                "total": 130,
+                "correct": 95,
+                "tp": 13,
+                "tn": 82,
+                "fp": 11,
+                "fn": 24,
+                "rejected": 0,
+                "balanced_accuracy": 0.6165
+              }
+            },
+            "ucla": {
+              "volume": {
+                "incumbent": {
+                  "total": 44,
+                  "correct": 37,
+                  "tp": 7,
+                  "tn": 30,
+                  "fp": 2,
+                  "fn": 5,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.7604
+                },
+                "candidate": {
+                  "total": 44,
+                  "correct": 36,
+                  "tp": 6,
+                  "tn": 30,
+                  "fp": 2,
+                  "fn": 6,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.7188
+                }
+              }
+            },
+            "tcp": {
+              "volume": {
+                "incumbent": {
+                  "total": 36,
+                  "correct": 18,
+                  "tp": 8,
+                  "tn": 10,
+                  "fp": 5,
+                  "fn": 10,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.5
+                },
+                "candidate": {
+                  "total": 36,
+                  "correct": 16,
+                  "tp": 10,
+                  "tn": 6,
+                  "fp": 9,
+                  "fn": 8,
+                  "rejected": 3,
+                  "balanced_accuracy": 0.4444
+                }
+              }
+            },
+            "grmpy": {
+              "volume": {
+                "incumbent": {
+                  "total": 18,
+                  "correct": 9,
+                  "tp": 0,
+                  "tn": 9,
+                  "fp": 0,
+                  "fn": 9,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.5
+                },
+                "candidate": {
+                  "total": 18,
+                  "correct": 8,
+                  "tp": 0,
+                  "tn": 8,
+                  "fp": 1,
+                  "fn": 9,
+                  "rejected": 0,
+                  "balanced_accuracy": 0.4444
+                }
+              }
+            }
+          },
+          "gates": {
+            "development_correct_increased": true,
+            "development_balanced_accuracy_preserved": true,
+            "ucla_correct_preserved": false,
+            "tcp_correct_preserved": false,
+            "ucla_or_tcp_correct_increased": false,
+            "ucla_plus_tcp_bipolar_detected_preserved": true,
+            "grmpy_correct_preserved": false,
+            "grmpy_bipolar_detected_preserved": true
+          },
+          "eligible_for_release": false
+        }
+      },
+      "prospective_rule": "Also preserve both correct and bipolar true positive counts in adult GRMPY."
+    }
+  }
+}

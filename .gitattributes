@@ -1,0 +1,3 @@
+# Both validation reports identify the deployed weights by their exact SHA-256.
+backend/artifacts/imaging_model.json -text
+*.joblib binary

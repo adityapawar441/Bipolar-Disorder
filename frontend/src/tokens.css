@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f7f0;
+  --surface: #fffef9;
+  --ink: #182e29;
+  --muted: #53645c;
+  --line: #c8d0c4;
+  --teal: #15564d;
+  --accent: var(--teal);
+  --accent-soft: #e0ecdf;
+  --on-accent: #fbfff7;
+  --danger: #8c322f;
+  --success: #22593a;
+  --frame: #153632;
+  --hover: #10453d;
+  --focus: #187267;
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'DM Sans Variable', 'Segoe UI', system-ui, sans-serif;
+  --max-width: 1240px;
+  --gutter: clamp(1.25rem, 4.8vw, 5rem);
+  --motion: 180ms cubic-bezier(.2,.75,.25,1);
+}

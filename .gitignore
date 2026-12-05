@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+.mindscreen-key
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+
+# Local research inputs and design captures
+/mindscreen_imaging/
+/.hallmark/
+/data/mdq_dataset.csv
+
+# The published manifest selects the versioned questionnaire bundle.
+/backend/artifacts/*.joblib

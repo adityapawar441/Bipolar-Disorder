@@ -1,0 +1,93 @@
+{
+  "artifact_generation": "models-f3e36fdb628a4e1d95a49c1da148b697",
+  "python_version": "3.13.15",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0",
+    "shap": "0.54.1",
+    "lime": "0.2.0.1"
+  },
+  "dataset_source": "synthetic",
+  "dataset_size": 1500,
+  "train_size": 1200,
+  "test_size": 300,
+  "positive_rate": 0.28,
+  "features": [
+    "q1_hyper",
+    "q2_irritable",
+    "q3_self_confident",
+    "q4_less_sleep",
+    "q5_talkative",
+    "q6_racing_thoughts",
+    "q7_distracted",
+    "q8_more_energy",
+    "q9_more_active",
+    "q10_more_social",
+    "q11_hypersexual",
+    "q12_reckless",
+    "q13_spending",
+    "co_occurrence",
+    "impairment_level",
+    "family_history"
+  ],
+  "best_model": "logistic_regression",
+  "models": {
+    "decision_tree": {
+      "id": "decision_tree",
+      "name": "Decision Tree",
+      "role": "Rule-Based Tree Baseline",
+      "accuracy": 0.95,
+      "precision": 0.9059,
+      "recall": 0.9167,
+      "f1": 0.9112,
+      "roc_auc": 0.9904,
+      "use_scaled": false
+    },
+    "random_forest": {
+      "id": "random_forest",
+      "name": "Random Forest",
+      "role": "Extension Ensemble",
+      "accuracy": 0.9933,
+      "precision": 1.0,
+      "recall": 0.9762,
+      "f1": 0.988,
+      "roc_auc": 1.0,
+      "use_scaled": false
+    },
+    "svm": {
+      "id": "svm",
+      "name": "Support Vector Machine (SVM)",
+      "role": "Kernel Boundary Classifier",
+      "accuracy": 0.9967,
+      "precision": 1.0,
+      "recall": 0.9881,
+      "f1": 0.994,
+      "roc_auc": 1.0,
+      "use_scaled": true
+    },
+    "logistic_regression": {
+      "id": "logistic_regression",
+      "name": "Logistic Regression",
+      "role": "Linear Odds Baseline",
+      "accuracy": 0.9967,
+      "precision": 0.9882,
+      "recall": 1.0,
+      "f1": 0.9941,
+      "roc_auc": 1.0,
+      "use_scaled": true
+    },
+    "xgboost": {
+      "id": "xgboost",
+      "name": "XGBoost",
+      "role": "Gradient Boosting",
+      "accuracy": 0.9933,
+      "precision": 1.0,
+      "recall": 0.9762,
+      "f1": 0.988,
+      "roc_auc": 1.0,
+      "use_scaled": false
+    }
+  }
+}
